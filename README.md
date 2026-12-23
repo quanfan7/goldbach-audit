@@ -4,8 +4,6 @@ BMOR specialisation and critical threshold for a near-prime estimate: audit of a
 
 ## Contents
 
-- `goldbach_audit.tex` — paper source
-- `goldbach_audit.pdf` — paper PDF
 - `Type2B22IntermediatePrimeGap.lean` — Lean corollary (intermediate prime-gap band)
 
 ## Status / non-claim
